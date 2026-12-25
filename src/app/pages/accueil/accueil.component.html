@@ -1,0 +1,219 @@
+<section id="accueil" class="hero">
+
+  <div class="hero-text">
+    <span class="welcome">✦ Bienvenue sur mon portfolio</span>
+
+    <p class="intro">BONJOUR, JE SUIS</p>
+
+    <h1>{{ nom }}</h1>
+
+    <h2>{{ titre }}</h2>
+
+    <p class="description">{{ description }}</p>
+
+    <div class="hero-buttons">
+      <a href="#projets" class="btn-main">
+        Découvrir mes projets ↗
+      </a>
+
+      <a href="Sarra_Nefzi_CV.pdf" target="_blank" class="btn-outline">
+        ↓ Télécharger mon CV
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-image">
+
+    <div class="glow"></div>
+
+    <div class="image-circle">
+      <img src="images/sarra.png"alt="Portrait de Sarra Nefzi">
+    </div>
+
+    
+  <div class="code-card">
+    <div class="code-header">
+      <span></span><span></span><span></span>
+    </div>
+
+    <p><span>const</span> developer = {{ '{' }}</p>
+    <p> &nbsp; name: <b>'Sarra'</b>,</p>
+    <p> &nbsp; passion: <b>'Coding'</b>,</p>
+    <p> &nbsp; status: <b>'Learning'</b></p>
+    <p>{{ '}' }};</p>
+  </div>
+
+
+    <div class="floating-icon angular">A</div>
+    <div class="floating-icon java">☕</div>
+    <div class="floating-icon flutter">ϟ</div>
+    <div class="floating-icon database">▤</div>
+
+    <div class="orbit"></div>
+  </div>
+
+  <div class="hero-info">
+
+    <div class="info-item">
+      <span>🎓</span>
+      <div>
+        <strong>Formation</strong>
+        <p>ISET Béja</p>
+      </div>
+    </div>
+
+    <div class="info-item">
+      <span>💻</span>
+      <div>
+        <strong>Compétences</strong>
+        <p>Angular, Spring Boot, Flutter...</p>
+      </div>
+    </div>
+
+    <div class="info-item">
+      <span>⭐</span>
+      <div>
+        <strong>Projets</strong>
+        <p>QuizzPro, Intelli-Event, ELK...</p>
+      </div>
+    </div>
+
+  </div>
+
+  <a href="#apropos" class="scroll-down">↓</a>
+
+</section>
+
+<section id="apropos" class="section">
+  <p class="section-label">À PROPOS</p>
+  <h2>Qui suis-je ?</h2>
+
+  <p class="section-description">
+    Je suis étudiante en troisième année de Licence Appliquée en Développement des Systèmes 
+    Informatiques à l'ISET de Béja, je me passionne pour le développement web et mobile,
+    l'intelligence artificielle et la Business Intelligence. Rigoureuse et motivée, 
+    j'aime relever de nouveaux défis techniques et me former en continu aux technologies
+    actuelles pour concevoir des solutions concrètes et performantes.
+  </p>
+</section>
+
+<section id="competences" class="section section-dark">
+  <p class="section-label">TECHNOLOGIES</p>
+  <h2>Mes compétences</h2>
+
+  <div class="skills">
+    <div class="skill" *ngFor="let competence of competences">
+      <span>✦</span> {{ competence }}
+    </div>
+  </div>
+</section>
+
+<section id="projets" class="section projects-section">
+  <p class="section-label">MON UNIVERS CRÉATIF</p>
+  <h2>Mes projets</h2>
+  <div class="projects">
+    <a class="project-card" *ngFor="let projet of projets"[routerLink]="['/projet', projet.id]">
+      <div class="project-image">
+        <img [src]="projet.image"[alt]="projet.nom">
+        
+        <span class="view-project">
+          Voir le projet ↗
+        </span>
+      </div>
+      <div class="project-content">
+        <span class="project-category">
+          {{ projet.categorie }}
+        </span>
+        <h3>{{ projet.nom }}</h3>
+        <p>{{ projet.description }}</p>
+        <div class="technologies">
+          <span *ngFor="let tech of projet.technologies">
+            {{ tech }}
+          </span>
+        </div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section id="services" class="section services-section" class="section section-dark">
+  <p class="section-label">MES DOMAINES</p>
+  <h2>Ce que je peux réaliser</h2>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">&lt;/&gt;</div>
+      <h3>Développement Web</h3>
+      <p>
+        Conception et développement d'applications web dynamiques et responsives avec 
+        Angular, Node.js et Spring Boot.
+      </p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">▣</div>
+      <h3>Développement Mobile</h3>
+      <p>
+        Création d'applications mobiles multiplateformes et natives avec Flutter
+        et Kotlin.
+      </p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">⌘</div>
+      <h3>API et Bases de données</h3>
+      <p>
+        Conception d'API RESTful sécurisées par JWT, modélisation et gestion de bases de
+        données MySQL.
+      </p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">▤</div>
+      <h3>Big Data et Analyse</h3>
+      <p>
+        Traitement et visualisation de journaux d'événements (logs) avec la suite ELK 
+        (Elasticsearch, Logstash, Kibana), stockage de données massives avec Apache 
+        HBase, et notions de l'écosystème Hadoop (HDFS, MapReduce).
+      </p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">✧</div>
+      <h3>Intelligence Artificielle</h3>
+      <p>
+        Notions solides en Machine Learning : apprentissage supervisé, non supervisé et 
+        semi-supervisé.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="formation" class="section projet-section">
+  <p class="section-label">PARCOURS</p>
+  <h2>Ma formation</h2>
+
+  <div class="formation-card"
+       *ngFor="let formation of formations">
+
+    <h3>{{ formation.diplome }}</h3>
+    <p>{{ formation.etablissement }}</p>
+    <span>{{ formation.periode }}</span>
+
+  </div>
+</section>
+
+<section id="contact" class="section contact">
+  <p class="section-label">CONTACT</p>
+
+  <h2>Travaillons ensemble !</h2>
+
+  <p>
+    Vous avez une opportunité de stage PFE ?
+    Je serais ravie d'échanger avec vous.
+  </p>
+
+  <a [href]="'mailto:' + email" class="btn-main">
+    Me contacter ↗
+  </a>
+
+  <div class="social-links">
+    <a [href]="github" target="_blank">GitHub ↗</a>
+    <a [href]="linkedin" target="_blank">LinkedIn ↗</a>
+  </div>
+</section>

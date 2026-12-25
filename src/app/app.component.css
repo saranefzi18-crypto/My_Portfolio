@@ -1,0 +1,118 @@
+:host {
+  display: block;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.navbar {
+  min-height: 90px;
+  padding: 0 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  background: rgba(248, 244, 239, 0.97);
+  border-bottom: 1px solid #E9DDF0;
+  backdrop-filter: blur(12px);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: #30243B;
+  text-decoration: none;
+}
+
+.logo > span {
+  font-size: 37px;
+  font-weight: bold;
+  color: #8053A6;
+}
+
+.logo strong {
+  display: block;
+  font-size: 25px;
+}
+
+.logo small {
+  display: block;
+  margin-top: 4px;
+  color: #786982;
+  font-size: 16px;
+}
+
+nav {
+  display: flex;
+  gap: 22px;
+}
+
+nav a {
+  color: #786982;
+  font-size: 17px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #8053A6;
+}
+
+.cv-nav {
+  padding: 12px 18px;
+  border: 1px solid #B58ACB;
+  border-radius: 30px;
+  color: #8053A6;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.cv-nav:hover {
+  background: #8053A6;
+  color: white;
+}
+
+@media (max-width: 1000px) {
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 600px) {
+  nav {
+    gap: 12px;
+  }
+
+  nav a {
+    font-size: 15px;
+  }
+
+  .cv-nav {
+    display: none;
+  }
+}
+
+footer {
+  width: 100%;
+  padding: 25px;
+  text-align: center;
+  background: #30243B;
+  color: #F8F4EF;
+  border-top: 1px solid #493653;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 17px;
+  line-height: 1.7;
+}

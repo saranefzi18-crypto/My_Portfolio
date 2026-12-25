@@ -1,0 +1,121 @@
+<div class="detail-page" *ngIf="projet">
+
+  <main>
+
+    <div class="project-hero">
+
+      <span class="project-category">
+        {{ projet.categorie }}
+      </span>
+
+      <h1>{{ projet.nom }}</h1>
+
+      <p>{{ projet.context }}</p>
+
+    </div>
+
+    <section id="presentation" class="detail-section">
+
+      <span class="number">01 / PRÉSENTATION</span>
+
+      <h2>À propos du projet</h2>
+
+      <p>{{ projet.description }}</p>
+
+    </section>
+
+    <section class="detail-section">
+
+      <span class="number">02 / PROBLÉMATIQUE</span>
+
+      <h2>Le problème</h2>
+
+      <p>{{ projet.probleme }}</p>
+
+    </section>
+
+    <section class="detail-section">
+
+      <span class="number">03 / SOLUTION</span>
+
+      <h2>La solution proposée</h2>
+
+      <p>{{ projet.solution }}</p>
+
+    </section>
+
+    <section class="detail-section">
+
+      <span class="number">04 / OBJECTIFS</span>
+
+      <h2>Les objectifs du projet</h2>
+
+      <ul>
+        <li *ngFor="let objectif of projet.objectifs">
+          {{ objectif }}
+        </li>
+      </ul>
+
+    </section>
+
+    <section class="detail-section">
+
+      <span class="number">05 / FONCTIONNALITÉS</span>
+
+      <h2>Fonctionnalités principales</h2>
+
+      <ul>
+        <li *ngFor="let fonctionnalite of projet.fonctionnalites">
+          {{ fonctionnalite }}
+        </li>
+      </ul>
+
+    </section>
+
+    <section class="detail-section">
+
+      <span class="number">06 / TECHNOLOGIES</span>
+
+      <h2>Tech Stack</h2>
+
+      <div class="tech-list">
+
+        <span *ngFor="let tech of projet.technologies">
+          {{ tech }}
+        </span>
+
+      </div>
+
+    </section>
+
+    <section class="detail-section">
+
+      <span class="number">07 / RÉALISATION</span>
+
+      <h2>Mon travail</h2>
+
+      <ul>
+        <li *ngFor="let tache of projet.travail">
+          {{ tache }}
+        </li>
+      </ul>
+
+    </section>
+
+    <div class="bottom-navigation">
+      <a routerLink="/" fragment="projets" class="btn-main">
+        ← Retour aux projets
+      </a>
+    </div>
+
+  </main>
+
+</div>
+
+<div *ngIf="!projet" class="not-found">
+
+  <h2>Projet introuvable</h2>
+
+  <a routerLink="/">Retour à l'accueil</a>
+
+</div>

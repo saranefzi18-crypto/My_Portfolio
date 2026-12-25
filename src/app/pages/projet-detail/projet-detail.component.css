@@ -1,0 +1,184 @@
+
+:host {
+  display: block;
+  font-family: "Times New Roman", Times, serif;
+  background: #F8F4EF;
+  color: #30243B;
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.detail-navbar {
+  height: 85px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #E5D7EB;
+}
+
+.back-link {
+  color: #8053A6;
+  text-decoration: none;
+  font-size: 19px;
+}
+
+.detail-navbar span {
+  color: #806C8A;
+  letter-spacing: 2px;
+}
+
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 35px;
+}
+
+.project-hero {
+  padding: 110px 0 100px;
+  border-bottom: 1px solid #E5D7EB;
+  animation: appear 0.8s ease;
+}
+
+.project-category,
+.number {
+  color: #9165AD;
+  letter-spacing: 3px;
+  font-size: 17px;
+}
+
+.project-hero h1 {
+  font-size: clamp(42px, 6vw, 72px);
+  color: #8053A6;
+  margin: 25px 0;
+}
+
+.project-hero p {
+  font-size: 23px;
+  line-height: 1.8;
+  color: #786982;
+  max-width: 750px;
+}
+
+.btn-main {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 15px 28px;
+  background: #8053A6;
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 19px;
+  transition: 0.3s;
+}
+
+.btn-main:hover {
+  background: #624078;
+  transform: translateY(-4px);
+}
+
+.detail-section {
+  padding: 65px 0;
+  border-bottom: 1px solid #E5D7EB;
+  animation: appear 0.8s ease both;
+}
+
+.detail-section h2 {
+  font-size: 35px;
+  margin: 20px 0;
+  color: #493653;
+}
+
+.detail-section p,
+.detail-section li {
+  color: #786982;
+  font-size: 21px;
+  line-height: 1.9;
+}
+
+.detail-section ul {
+  padding-left: 25px;
+}
+
+.tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.tech-list span {
+  background: white;
+  border: 1px solid #E5D7EB;
+  padding: 13px 23px;
+  border-radius: 25px;
+  color: #8053A6;
+  font-size: 19px;
+  transition: 0.3s;
+}
+
+.tech-list span:hover {
+  background: #8053A6;
+  color: white;
+  transform: translateY(-4px);
+}
+
+.bottom-navigation {
+  text-align: center;
+  padding: 60px 0;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #30243B;
+  color: white;
+  font-size: 17px;
+}
+
+.not-found {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .detail-navbar {
+    padding: 0 5%;
+  }
+
+  .detail-navbar span {
+    font-size: 12px;
+  }
+
+  main {
+    padding: 0 20px;
+  }
+
+  .project-hero {
+    padding: 75px 0;
+  }
+
+  .project-hero h1 {
+    font-size: 39px;
+  }
+
+  .project-hero p,
+  .detail-section p,
+  .detail-section li {
+    font-size: 18px;
+  }
+}
+
