@@ -12,7 +12,7 @@ export class AccueilComponent {
   nom = 'Sarra Nefzi';
   titre = 'Étudiante en 3ème année DSI';
 
-  description = "Passionnée par le développement informatique, je suis à la recherche d'un stage de fin d'études (PFE) afin de mettre en pratique mes compétences Full Stack, relever de nouveaux défis techniques et enrichir mon expérience professionnelle au sein d'une équipe dynamique.";
+  description = "Attirée par le développement informatique, je suis à la recherche d'un stage de fin d'études (PFE) afin de mettre en pratique mes compétences Full Stack, relever de nouveaux défis techniques et enrichir mon expérience professionnelle au sein d'une équipe dynamique.";
 
   competences = [
     'Angular','Node.js', 'API RESTful',
