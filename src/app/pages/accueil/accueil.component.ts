@@ -27,7 +27,7 @@ export class AccueilComponent {
     nom: 'Analyse de logs avec ELK',
     description: 'Analyse et visualisation des fichiers Logs avec la stack ELK.',
     categorie: 'Big Data',
-    image: '/images/Dashbord.png',
+    image: 'images/Dashbord.png',
     technologies: ['Elasticsearch', 'Logstash', 'Kibana', 'Docker']
   },
   {
@@ -36,7 +36,7 @@ export class AccueilComponent {
     nom: 'QuizzPro',
     description: 'Plateforme Web et Mobile de gestion et de suivi des quiz.',
     categorie: 'Web & Mobile',
-    image: '/images/quizpro.png',
+    image: 'images/quizpro.png',
     technologies: ['Angular', 'Spring Boot', 'Flutter', 'MySQL']
   },
   {
@@ -45,7 +45,7 @@ export class AccueilComponent {
     nom: 'Intelli-Event',
     description: 'Application web de gestion et de réservation des événements culturels.',
     categorie: 'Development Web',
-    image: '/images/IntelliEventAcc.png',
+    image: 'images/IntelliEventAcc.png',
     technologies: ['Angular', 'Node.js', 'MySQL', 'JWT']
   },
   {
@@ -54,7 +54,7 @@ export class AccueilComponent {
     nom: 'Portail Intranet - TRANSTU',
     description: 'Application intranet de gestion des applications et de leurs documents.',
     categorie: 'Development Web',
-    image: '/images/TranstuIntrenetAcc.png',
+    image: 'images/TranstuIntrenetAcc.png',
     technologies: ['Angular', 'Node.js', 'Sequelize', 'JWT']
   }
 ];
