@@ -4,7 +4,7 @@ Portfolio web personnel présentant mon parcours, mes compétences et mes projet
 
 🌐 **Démo en ligne :** https://saranefzi18-crypto.github.io/My_Portfolio/
 
-![Aperçu du portfolio](screenshots/accueil.png)
+![Aperçu du portfolio](screenshots/acceuil.png)
 
 ## Fonctionnalités
 
