@@ -2,7 +2,7 @@
 
 Portfolio web personnel présentant mon parcours, mes compétences et mes projets de développement logiciel.
 
-🌐 **Démo en ligne :** https://saranefzi18-crypto.github.io/My_Portfolio/
+🌐 **Démo en ligne :** [Voir nom portfolio](https://saranefzi18-crypto.github.io/My_Portfolio/)
 
 ![Aperçu du portfolio](screenshots/acceuil.png)
 
