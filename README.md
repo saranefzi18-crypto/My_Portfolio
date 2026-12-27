@@ -62,8 +62,3 @@ src/app/        → composants Angular (accueil, détail des projets)
 public/images/  → images et captures d'écran des projets
 public/         → CV téléchargeable (Sarra_Nefzi_CV.pdf)
 ```
-
-## Contact
-
-- 📧 saranefzi18@gmail.com
-- 💼 [LinkedIn](https://www.linkedin.com/in/sarra-nefzi-a532ba365/)
