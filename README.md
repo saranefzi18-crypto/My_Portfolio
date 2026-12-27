@@ -44,7 +44,7 @@ cd My_Portfolio
 npm install
 
 # Lancer le serveur de développement
-ng serve
+npm start
 ```
 
 Ouvrir ensuite `http://localhost:4200/` dans le navigateur.
