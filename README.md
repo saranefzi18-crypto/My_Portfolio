@@ -6,10 +6,6 @@ Portfolio web personnel présentant mon parcours, mes compétences et mes projet
 
 ![Aperçu du portfolio](screenshots/accueil.png)
 
-## À propos
-
-Étudiante en 3ᵉ année de Licence Appliquée en Développement des Systèmes Informatiques à l'ISET de Béja, je recherche un **stage de fin d'études (PFE) à partir du 25 janvier 2027** en développement web et mobile, IA ou data. Ce portfolio a été conçu et déployé de A à Z avec Angular.
-
 ## Fonctionnalités
 
 - Page d'accueil avec présentation et bouton de téléchargement du CV
@@ -44,7 +40,7 @@ cd My_Portfolio
 npm install
 
 # Lancer le serveur de développement
-ng serve
+npm start
 ```
 
 Ouvrir ensuite `http://localhost:4200/` dans le navigateur.
@@ -62,8 +58,3 @@ src/app/        → composants Angular (accueil, détail des projets)
 public/images/  → images et captures d'écran des projets
 public/         → CV téléchargeable (Sarra_Nefzi_CV.pdf)
 ```
-
-## Contact
-
-- 📧 saranefzi18@gmail.com
-- 💼 [LinkedIn](https://www.linkedin.com/in/sarra-nefzi-a532ba365/)
