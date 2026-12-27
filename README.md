@@ -1,59 +1,69 @@
-# SarraNefziPortfolio
+# Portfolio – Sarra NEFZI
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.0.5.
+Portfolio web personnel présentant mon parcours, mes compétences et mes projets de développement logiciel.
 
-## Development server
+🌐 **Démo en ligne :** https://saranefzi18-crypto.github.io/My_Portfolio/
 
-To start a local development server, run:
+![Aperçu du portfolio](screenshots/accueil.png)
+
+## À propos
+
+Étudiante en 3ᵉ année de Licence Appliquée en Développement des Systèmes Informatiques à l'ISET de Béja, je recherche un **stage de fin d'études (PFE) à partir du 25 janvier 2027** en développement web et mobile, IA ou data. Ce portfolio a été conçu et déployé de A à Z avec Angular.
+
+## Fonctionnalités
+
+- Page d'accueil avec présentation et bouton de téléchargement du CV
+- Sections : à propos, compétences (avec logos), projets, services, formation et contact
+- Page de détail pour chaque projet grâce au routage Angular
+- Design responsive (ordinateur, tablette, mobile)
+- Déploiement sur GitHub Pages
+
+## Projets présentés
+
+| Projet | Description | Technologies |
+|---|---|---|
+| **Analyse de logs avec ELK** | Collecte, filtrage et visualisation de logs | Elasticsearch, Logstash, Kibana, Docker |
+| **QuizzPro** | Plateforme web et mobile de formation et d'évaluation des équipes commerciales | Spring Boot, Angular, Flutter |
+| **Intelli-Event** | Gestion et réservation d'événements culturels | Node.js, Express, Angular, MySQL, JWT |
+| **Portail Intranet – TRANSTU** | Gestion des applications et de leurs documents | Angular, Node.js, Sequelize, JWT |
+
+## Technologies utilisées
+
+Angular · TypeScript · HTML5 · CSS3 · Angular Router · Git · GitHub · GitHub Pages
+
+## Lancer le projet en local
+
+**Prérequis :** [Node.js](https://nodejs.org/) et Angular CLI (`npm install -g @angular/cli`).
 
 ```bash
+# Cloner le dépôt
+git clone https://github.com/saranefzi18-crypto/My_Portfolio.git
+cd My_Portfolio
+
+# Installer les dépendances
+npm install
+
+# Lancer le serveur de développement
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Ouvrir ensuite `http://localhost:4200/` dans le navigateur.
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Déploiement sur GitHub Pages
 
 ```bash
-ng generate component component-name
+ng deploy --base-href=/My_Portfolio/
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Structure du projet
 
-```bash
-ng generate --help
+```
+src/app/        → composants Angular (accueil, détail des projets)
+public/images/  → images et captures d'écran des projets
+public/         → CV téléchargeable (Sarra_Nefzi_CV.pdf)
 ```
 
-## Building
+## Contact
 
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+- 📧 saranefzi18@gmail.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/sarra-nefzi-a532ba365/)
