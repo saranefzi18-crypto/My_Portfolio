@@ -6,10 +6,6 @@ Portfolio web personnel présentant mon parcours, mes compétences et mes projet
 
 ![Aperçu du portfolio](screenshots/accueil.png)
 
-## À propos
-
-Étudiante en 3ᵉ année de Licence Appliquée en Développement des Systèmes Informatiques à l'ISET de Béja, je recherche un **stage de fin d'études (PFE) à partir du 25 janvier 2027** en développement web et mobile, IA ou data. Ce portfolio a été conçu et déployé de A à Z avec Angular.
-
 ## Fonctionnalités
 
 - Page d'accueil avec présentation et bouton de téléchargement du CV
