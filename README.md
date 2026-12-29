@@ -1,4 +1,4 @@
-# Portfolio – Sarra NEFZI
+# Portfolio
 
 Portfolio web personnel présentant mon parcours, mes compétences et mes projets de développement logiciel.
 
@@ -18,7 +18,7 @@ Portfolio web personnel présentant mon parcours, mes compétences et mes projet
 
 Angular · TypeScript · HTML5 · CSS3 · Angular Router · Git · GitHub · GitHub Pages
 
-## Lancer le projet en local
+## Lancer le portfolio en local
 
 **Prérequis :** [Node.js](https://nodejs.org/) et Angular CLI (`npm install -g @angular/cli`).
 
