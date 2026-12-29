@@ -14,15 +14,6 @@ Portfolio web personnel présentant mon parcours, mes compétences et mes projet
 - Design responsive (ordinateur, tablette, mobile)
 - Déploiement sur GitHub Pages
 
-## Projets présentés
-
-| Projet | Description | Technologies |
-|---|---|---|
-| **Analyse de logs avec ELK** | Collecte, filtrage et visualisation de logs | Elasticsearch, Logstash, Kibana, Docker |
-| **QuizzPro** | Plateforme web et mobile de formation et d'évaluation des équipes commerciales | Spring Boot, Angular, Flutter |
-| **Intelli-Event** | Gestion et réservation d'événements culturels | Node.js, Express, Angular, MySQL, JWT |
-| **Portail Intranet – TRANSTU** | Gestion des applications et de leurs documents | Angular, Node.js, Sequelize, JWT |
-
 ## Technologies utilisées
 
 Angular · TypeScript · HTML5 · CSS3 · Angular Router · Git · GitHub · GitHub Pages
